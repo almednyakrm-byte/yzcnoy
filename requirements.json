@@ -1,0 +1,48 @@
+{
+  "project_type": "blog",
+  "modules": [
+    "posts",
+    "comments",
+    "categories",
+    "tags"
+  ],
+  "pages": [
+    "home",
+    "posts",
+    "post_details",
+    "categories",
+    "tags",
+    "login",
+    "register",
+    "profile",
+    "admin_dashboard"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "posts",
+      "post_details",
+      "categories",
+      "tags",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "posts",
+      "post_details",
+      "categories",
+      "tags",
+      "profile",
+      "create_post"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "posts_manage",
+      "comments_manage",
+      "categories_manage",
+      "tags_manage",
+      "users_manage"
+    ]
+  }
+}
